@@ -1,4 +1,14 @@
 # App Showcase
+## Audio Deck
+[PROMPT Build Audio Deck.md](https://github.com/user-attachments/files/31523959/PROMPT.Build.Audio.Deck.md)
+[PROMPT Design Audio Deck.md](https://github.com/user-attachments/files/31523963/PROMPT.Design.Audio.Deck.md)
+[PROMPT Javascript Audio Deck.md](https://github.com/user-attachments/files/31523965/PROMPT.Javascript.Audio.Deck.md)
+
+## Budget OS
+[PROMPT Build Budget OS.md](https://github.com/user-attachments/files/31523974/PROMPT.Build.Budget.OS.md)
+[PROMPT Design Budget OS.md](https://github.com/user-attachments/files/31523984/PROMPT.Design.Budget.OS.md)
+[PROMPT Javascript Budget OS.md](https://github.com/user-attachments/files/31523985/PROMPT.Javascript.Budget.OS.md)
+
 ## Canvas Flow
 [PROMPT A — BUILD Canvas Flow.md](https://github.com/user-attachments/files/31377345/PROMPT.A.BUILD.Canvas.Flow.md)<br>
 [PROMPT B — DESIGN Canvas Flow.md](https://github.com/user-attachments/files/31377348/PROMPT.B.DESIGN.Canvas.Flow.md)<br>
@@ -8,6 +18,11 @@
 [PROMPT A — BUILD Data Lens.md](https://github.com/user-attachments/files/31377368/PROMPT.A.BUILD.Data.Lens.md)<br>
 [PROMPT B — DESIGN Data Lens.md](https://github.com/user-attachments/files/31377377/PROMPT.B.DESIGN.Data.Lens.md)<br>
 [PROMPT C — ADVANCED JAVASCRIPT Data Lens.md](https://github.com/user-attachments/files/31377384/PROMPT.C.ADVANCED.JAVASCRIPT.Data.Lens.md)
+
+## Dev Bench
+[PROMPT Build Dev Bench.md](https://github.com/user-attachments/files/31523997/PROMPT.Build.Dev.Bench.md)
+[PROMPT Design Dev Bench.md](https://github.com/user-attachments/files/31524000/PROMPT.Design.Dev.Bench.md)
+[PROMPT Javascript Dev Bench.md](https://github.com/user-attachments/files/31524002/PROMPT.Javascript.Dev.Bench.md)
 
 ## Flow Pilot
 [PROMPT A — BUILD Flow Pilot.md](https://github.com/user-attachments/files/31377398/PROMPT.A.BUILD.Flow.Pilot.md)<br>
