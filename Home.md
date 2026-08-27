@@ -64,6 +64,16 @@
 [PROMPT Design Query Lab.md](https://github.com/user-attachments/files/31524984/PROMPT.Design.Query.Lab.md)<br>
 [PROMPT Javascript Query Lab.md](https://github.com/user-attachments/files/31524987/PROMPT.Javascript.Query.Lab.md)
 
+## Receipt Vault
+[PROMPT Build Receipt Vault.md](https://github.com/user-attachments/files/31525870/PROMPT.Build.Receipt.Vault.md)
+[PROMPT Design Receipt Vault.md](https://github.com/user-attachments/files/31525873/PROMPT.Design.Receipt.Vault.md)
+[PROMPT Javascript Receipt Vault.md](https://github.com/user-attachments/files/31525877/PROMPT.Javascript.Receipt.Vault.md)
+
+## Room Planr
+[PROMPT Build Room Planr.md](https://github.com/user-attachments/files/31525853/PROMPT.Build.Room.Planr.md)
+[PROMPT Design Room Planr.md](https://github.com/user-attachments/files/31525858/PROMPT.Design.Room.Planr.md)
+[PROMPT Javascript Room Planr.md](https://github.com/user-attachments/files/31525864/PROMPT.Javascript.Room.Planr.md)
+
 ## Sheet Forge
 [PROMPT A — BUILD Sheet Forge.md](https://github.com/user-attachments/files/31377464/PROMPT.A.BUILD.Sheet.Forge.md)<br>
 [PROMPT B — DESIGN Sheet Forge.md](https://github.com/user-attachments/files/31377466/PROMPT.B.DESIGN.Sheet.Forge.md)<br>
