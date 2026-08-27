@@ -59,6 +59,11 @@
 [PROMPT Design Pixel Forge.md](https://github.com/user-attachments/files/31524877/PROMPT.Design.Pixel.Forge.md)<br>
 [PROMPT Javascript Pixel Forge.md](https://github.com/user-attachments/files/31524880/PROMPT.Javascript.Pixel.Forge.md)
 
+## Query Lab
+[PROMPT Build Query Lab.md](https://github.com/user-attachments/files/31524981/PROMPT.Build.Query.Lab.md)<br>
+[PROMPT Design Query Lab.md](https://github.com/user-attachments/files/31524984/PROMPT.Design.Query.Lab.md)<br>
+[PROMPT Javascript Query Lab.md](https://github.com/user-attachments/files/31524987/PROMPT.Javascript.Query.Lab.md)
+
 ## Sheet Forge
 [PROMPT A — BUILD Sheet Forge.md](https://github.com/user-attachments/files/31377464/PROMPT.A.BUILD.Sheet.Forge.md)<br>
 [PROMPT B — DESIGN Sheet Forge.md](https://github.com/user-attachments/files/31377466/PROMPT.B.DESIGN.Sheet.Forge.md)<br>
