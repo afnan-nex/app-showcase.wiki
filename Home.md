@@ -1,12 +1,12 @@
 # App Showcase
 ## Audio Deck
-[PROMPT Build Audio Deck.md](https://github.com/user-attachments/files/31523959/PROMPT.Build.Audio.Deck.md)
-[PROMPT Design Audio Deck.md](https://github.com/user-attachments/files/31523963/PROMPT.Design.Audio.Deck.md)
+[PROMPT Build Audio Deck.md](https://github.com/user-attachments/files/31523959/PROMPT.Build.Audio.Deck.md)<br>
+[PROMPT Design Audio Deck.md](https://github.com/user-attachments/files/31523963/PROMPT.Design.Audio.Deck.md)<br>
 [PROMPT Javascript Audio Deck.md](https://github.com/user-attachments/files/31523965/PROMPT.Javascript.Audio.Deck.md)
 
 ## Budget OS
-[PROMPT Build Budget OS.md](https://github.com/user-attachments/files/31523974/PROMPT.Build.Budget.OS.md)
-[PROMPT Design Budget OS.md](https://github.com/user-attachments/files/31523984/PROMPT.Design.Budget.OS.md)
+[PROMPT Build Budget OS.md](https://github.com/user-attachments/files/31523974/PROMPT.Build.Budget.OS.md)<br>
+[PROMPT Design Budget OS.md](https://github.com/user-attachments/files/31523984/PROMPT.Design.Budget.OS.md)<br>
 [PROMPT Javascript Budget OS.md](https://github.com/user-attachments/files/31523985/PROMPT.Javascript.Budget.OS.md)
 
 ## Canvas Flow
@@ -20,14 +20,24 @@
 [PROMPT C — ADVANCED JAVASCRIPT Data Lens.md](https://github.com/user-attachments/files/31377384/PROMPT.C.ADVANCED.JAVASCRIPT.Data.Lens.md)
 
 ## Dev Bench
-[PROMPT Build Dev Bench.md](https://github.com/user-attachments/files/31523997/PROMPT.Build.Dev.Bench.md)
-[PROMPT Design Dev Bench.md](https://github.com/user-attachments/files/31524000/PROMPT.Design.Dev.Bench.md)
+[PROMPT Build Dev Bench.md](https://github.com/user-attachments/files/31523997/PROMPT.Build.Dev.Bench.md)<br>
+[PROMPT Design Dev Bench.md](https://github.com/user-attachments/files/31524000/PROMPT.Design.Dev.Bench.md)<br>
 [PROMPT Javascript Dev Bench.md](https://github.com/user-attachments/files/31524002/PROMPT.Javascript.Dev.Bench.md)
 
 ## Flow Pilot
 [PROMPT A — BUILD Flow Pilot.md](https://github.com/user-attachments/files/31377398/PROMPT.A.BUILD.Flow.Pilot.md)<br>
 [PROMPT B — DESIGN Flow Pilot.md](https://github.com/user-attachments/files/31377400/PROMPT.B.DESIGN.Flow.Pilot.md)<br>
 [PROMPT C — ADVANCED JAVASCRIPT Flow Pilot.md](https://github.com/user-attachments/files/31377405/PROMPT.C.ADVANCED.JAVASCRIPT.Flow.Pilot.md)
+
+## Game Smith
+[PROMPT Build Game Smith.md](https://github.com/user-attachments/files/31524812/PROMPT.Build.Game.Smith.md)<br>
+[PROMPT Design Game Smith.md](https://github.com/user-attachments/files/31524822/PROMPT.Design.Game.Smith.md)<br>
+[PROMPT Javascript Game Smith.md](https://github.com/user-attachments/files/31524827/PROMPT.Javascript.Game.Smith.md)
+
+## Map Craft
+[PROMPT Build Map Craft.md](https://github.com/user-attachments/files/31524843/PROMPT.Build.Map.Craft.md)<br>
+[PROMPT Design Map Craft.md](https://github.com/user-attachments/files/31524845/PROMPT.Design.Map.Craft.md)<br>
+[PROMPT Javascript Map Craft.md](https://github.com/user-attachments/files/31524847/PROMPT.Javascript.Map.Craft.md)
 
 ## Media Studio
 [PROMPT A — BUILD Media Studio.md](https://github.com/user-attachments/files/31377410/PROMPT.A.BUILD.Media.Studio.md)<br>
@@ -43,6 +53,11 @@
 [PROMPT A — BUILD Note Space.md](https://github.com/user-attachments/files/31377449/PROMPT.A.BUILD.Note.Space.md)<br>
 [PROMPT B — DESIGN Note Space.md](https://github.com/user-attachments/files/31377453/PROMPT.B.DESIGN.Note.Space.md)<br>
 [PROMPT C — ADVANCED JAVASCRIPT Note Space.md](https://github.com/user-attachments/files/31377456/PROMPT.C.ADVANCED.JAVASCRIPT.Note.Space.md)
+
+## Pixel Forge
+[PROMPT Build Pixel Forge.md](https://github.com/user-attachments/files/31524875/PROMPT.Build.Pixel.Forge.md)<br>
+[PROMPT Design Pixel Forge.md](https://github.com/user-attachments/files/31524877/PROMPT.Design.Pixel.Forge.md)<br>
+[PROMPT Javascript Pixel Forge.md](https://github.com/user-attachments/files/31524880/PROMPT.Javascript.Pixel.Forge.md)
 
 ## Sheet Forge
 [PROMPT A — BUILD Sheet Forge.md](https://github.com/user-attachments/files/31377464/PROMPT.A.BUILD.Sheet.Forge.md)<br>
