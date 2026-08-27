@@ -65,13 +65,13 @@
 [PROMPT Javascript Query Lab.md](https://github.com/user-attachments/files/31524987/PROMPT.Javascript.Query.Lab.md)
 
 ## Receipt Vault
-[PROMPT Build Receipt Vault.md](https://github.com/user-attachments/files/31525870/PROMPT.Build.Receipt.Vault.md)
-[PROMPT Design Receipt Vault.md](https://github.com/user-attachments/files/31525873/PROMPT.Design.Receipt.Vault.md)
+[PROMPT Build Receipt Vault.md](https://github.com/user-attachments/files/31525870/PROMPT.Build.Receipt.Vault.md)<br>
+[PROMPT Design Receipt Vault.md](https://github.com/user-attachments/files/31525873/PROMPT.Design.Receipt.Vault.md)<br>
 [PROMPT Javascript Receipt Vault.md](https://github.com/user-attachments/files/31525877/PROMPT.Javascript.Receipt.Vault.md)
 
 ## Room Planr
-[PROMPT Build Room Planr.md](https://github.com/user-attachments/files/31525853/PROMPT.Build.Room.Planr.md)
-[PROMPT Design Room Planr.md](https://github.com/user-attachments/files/31525858/PROMPT.Design.Room.Planr.md)
+[PROMPT Build Room Planr.md](https://github.com/user-attachments/files/31525853/PROMPT.Build.Room.Planr.md)<br>
+[PROMPT Design Room Planr.md](https://github.com/user-attachments/files/31525858/PROMPT.Design.Room.Planr.md)<br>
 [PROMPT Javascript Room Planr.md](https://github.com/user-attachments/files/31525864/PROMPT.Javascript.Room.Planr.md)
 
 ## Sheet Forge
@@ -83,6 +83,11 @@
 [PROMPT A — BUILD Task Board.md](https://github.com/user-attachments/files/31377477/PROMPT.A.BUILD.Task.Board.md)<br>
 [PROMPT B — DESIGN Task Board.md](https://github.com/user-attachments/files/31377480/PROMPT.B.DESIGN.Task.Board.md)<br>
 [PROMPT C — ADVANCED JAVASCRIPT Task Board.md](https://github.com/user-attachments/files/31377481/PROMPT.C.ADVANCED.JAVASCRIPT.Task.Board.md)
+
+## Time Grid
+[PROMPT Build Time Grid.md](https://github.com/user-attachments/files/31525961/PROMPT.Build.Time.Grid.md)<br>
+[PROMPT Design Time Grid.md](https://github.com/user-attachments/files/31525965/PROMPT.Design.Time.Grid.md)<br>
+[PROMPT Javascript Time Grid.md](https://github.com/user-attachments/files/31525967/PROMPT.Javascript.Time.Grid.md)
 
 ## Vault Pass
 [PROMPT A — BUILD Vault Pass.md](https://github.com/user-attachments/files/31377491/PROMPT.A.BUILD.Vault.Pass.md)<br>
